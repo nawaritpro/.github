@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/cover.png" alt="Nawar IT Solutions — IT infrastructure, Microsoft 365, virtualisation, Linux" width="100%">
+  <img src="assets/cover-banner.png" alt="Nawar IT Solutions — IT infrastructure, Microsoft 365, virtualisation, Linux" width="100%">
 </div>
 
 ### Infrastructure engineering for businesses that depend on their servers.
